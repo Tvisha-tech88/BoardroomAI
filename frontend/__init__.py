@@ -1,0 +1,1 @@
+"""Boardroom AI — Streamlit frontend."""
